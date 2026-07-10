@@ -26,11 +26,11 @@ author:
   avatar           : "profile.png"
   name             : "Dohyeong Ki"
   pronouns         : # example: "she/her"  
-  bio              : "PhD Student in Statistics at UC Berkeley"
-  location         : "Berkeley, CA"
+  bio              : "Postdoctoral Researcher at Columbia University"
+  location         : "New York, NY"
   employer         : # "UC Berkeley"
   uri              : # URL
-  email            : "dohyeong_ki@berkeley.edu" 
+  email            : "dk3560@columbia.edu" 
 
   # Academic websites
   academia         : # URL
