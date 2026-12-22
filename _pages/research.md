@@ -5,14 +5,17 @@ permalink: /research/
 author_profile: true
 ---
 
-## Submitted/Under Revision Articles
+## Preprints and Submitted/Under Revision Articles
+
+- **Ki, D.**, Arlene K. H., K., and Guntuboyina, A. (2026+) Nearly 
+log-concave density estimation. 
+[[arxiv]](https://arxiv.org/abs/2612.34126)
+[[code]](https://github.com/DohyeongKi/nlcden-paper)
 
 - **Ki, D.** and Guntuboyina, A. (2026+) What functions does XGBoost 
-learn? Submitted. [[arXiv]](https://arxiv.org/abs/2601.05444)
-[[slides]](/files/NUS_Jan2026.pdf)
+learn? [[arXiv]](https://arxiv.org/abs/2601.05444)
+[[slides]](/files/KAIST_Jun2026.pdf)
 [[poster]](/files/INRC_Dec2025.pdf)
-    - ICSDS Student Travel Award, Institute of Mathematical Statistics, 
-    2025
 
 ## Publications
 
@@ -23,10 +26,6 @@ publication. [[arXiv]](https://arxiv.org/abs/2501.04360)
 [[code]](https://github.com/DohyeongKi/tc-reg-paper)
 [[slides]](/files/JSM_Aug2025.pdf)
 [[poster]](/files/BSTARS_Apr2024.pdf)
-    - KISS Outstanding Student Paper Award, Korean International 
-    Statistical Society, 2025
-    - IMS Hannan Graduate Student Travel Award, Institute of 
-    Mathematical Statistics, 2024
 
 - **Ki, D.**, Fang, B., and Guntuboyina, A. (2024) MARS via LASSO. 
 *Annals of Statistics*, 52(3), 1102-1126. 
@@ -34,10 +33,6 @@ publication. [[arXiv]](https://arxiv.org/abs/2501.04360)
 [[journal]](https://projecteuclid.org/journals/annals-of-statistics/volume-52/issue-3/MARS-via-LASSO/10.1214/24-AOS2384.full)
 [[code]](https://github.com/DohyeongKi/mars-lasso-paper) 
 [[slides]](/files/IISA_2023.pdf)
-    - IISA Student Paper Award, International Indian Statistical 
-    Association, 2023
-    - SFASA Student Travel Award, San Francisco Bay Area Chapter of the 
-    American Statistical Association, 2022
 
 - **Ki, D.** and Park, B. U. (2021) Intrinsic Hölder classes of 
 density functions on Riemannian manifolds and lower bounds to 
@@ -50,6 +45,10 @@ homomorphic encryption. In *Cryptographer's Track at the RSA Conference (CT-RSA)
 [[proceedings]](https://link.springer.com/chapter/10.1007/978-3-030-40186-3_16)
 
 ## Software
+
+- **nlcden**: Python package for nearly log-concave density estimation.
+[[pypi]](https://pypi.org/project/nlcden/)
+[[github]](https://github.com/DohyeongKi/nlcden)
 
 - **regmdc**: R package for fitting nonparametric regression models 
 with mixed derivative constraints. 
