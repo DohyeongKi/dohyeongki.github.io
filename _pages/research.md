@@ -7,7 +7,7 @@ author_profile: true
 
 ## Preprints and Submitted/Under Revision Articles
 
-- **Ki, D.**, Kim, Arlene K. H., and Guntuboyina, A. (2026+) Nearly 
+- **Ki, D.**, Kim, A. K. H., and Guntuboyina, A. (2026+) Nearly 
 log-concave density estimation. 
 [[arxiv]](https://arxiv.org/abs/2612.34126)
 [[code]](https://github.com/DohyeongKi/nlcden-paper)
