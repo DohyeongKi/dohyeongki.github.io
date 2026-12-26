@@ -13,7 +13,8 @@ author_profile: true
 
 ## Graduate Student Instructor (GSI) at UC Berkeley
 - STAT 153/248: Introduction to Time Series/Analysis of Time Series, 
-Spring 2025 and Fall 2025 [[website]](https://stat153.berkeley.edu/spring-2025/)
+Spring 2025 [[website]](https://stat153.berkeley.edu/spring-2025/)
+and Fall 2025 [[website]](https://stat153.berkeley.edu/fall-2025/)
 - STAT 210A: Theoretical Statistics, Fall 2021 and Fall 2024 
 [[website]](https://stat210a.berkeley.edu/fall-2024/)
 - STAT 151A: Linear Modelling: Theory and Applications, Spring 2024 
