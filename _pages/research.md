@@ -20,7 +20,7 @@ learn? [[arXiv]](https://arxiv.org/abs/2601.05444)
 ## Publications
 
 - **Ki, D.** and Guntuboyina, A. (2026) Totally concave regression. 
-*Journal of the American Statistical Association*, 121(555), 2203–2214. 
+*Journal of the American Statistical Association* 121(555), 2203–2214. 
 [[arXiv]](https://arxiv.org/abs/2501.04360) 
 [[journal]](https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2620145)
 [[code]](https://github.com/DohyeongKi/tc-reg-paper)
@@ -28,7 +28,7 @@ learn? [[arXiv]](https://arxiv.org/abs/2601.05444)
 [[poster]](/files/BSTARS_Apr2024.pdf)
 
 - **Ki, D.**, Fang, B., and Guntuboyina, A. (2024) MARS via LASSO. 
-*Annals of Statistics*, 52(3), 1102–1126. 
+*Annals of Statistics* 52(3), 1102–1126. 
 [[arXiv]](https://arxiv.org/abs/2111.11694) 
 [[journal]](https://projecteuclid.org/journals/annals-of-statistics/volume-52/issue-3/MARS-via-LASSO/10.1214/24-AOS2384.full)
 [[code]](https://github.com/DohyeongKi/mars-lasso-paper) 
@@ -36,7 +36,7 @@ learn? [[arXiv]](https://arxiv.org/abs/2601.05444)
 
 - **Ki, D.** and Park, B. U. (2021) Intrinsic Hölder classes of 
 density functions on Riemannian manifolds and lower bounds to 
-convergence rates. *Statistics & Probability Letters*, 169, 108959.
+convergence rates. *Statistics & Probability Letters* 169, 108959.
 [[journal]](https://www.sciencedirect.com/science/article/pii/S0167715220302625)
 
 - Han, K. and **Ki, D.** (2020) Better bootstrapping for approximate 
