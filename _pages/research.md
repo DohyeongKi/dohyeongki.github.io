@@ -9,7 +9,7 @@ author_profile: true
 
 - **Ki, D.**, Kim, A. K. H., and Guntuboyina, A. (2026+) Nearly 
 log-concave density estimation. 
-[[arxiv]](https://arxiv.org/abs/2612.34126)
+[[arXiv]](https://arxiv.org/abs/2612.34126)
 [[code]](https://github.com/DohyeongKi/nlcden-paper)
 
 - **Ki, D.** and Guntuboyina, A. (2026+) What functions does XGBoost 
@@ -20,8 +20,8 @@ learn? [[arXiv]](https://arxiv.org/abs/2601.05444)
 ## Publications
 
 - **Ki, D.** and Guntuboyina, A. (2026) Totally concave regression. 
-*Journal of the American Statistical Association*, accepted for 
-publication. [[arXiv]](https://arxiv.org/abs/2501.04360) 
+*Journal of the American Statistical Association*, 121(555), 2203-2214. 
+[[arXiv]](https://arxiv.org/abs/2501.04360) 
 [[journal]](https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2620145)
 [[code]](https://github.com/DohyeongKi/tc-reg-paper)
 [[slides]](/files/JSM_Aug2025.pdf)
